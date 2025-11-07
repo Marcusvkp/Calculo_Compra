@@ -1,6 +1,8 @@
+# Função para calcular o valor final de um produto com base em quantidade, moeda, desconto ou acréscimo
 def calcular_valor(valor_prod, qtde, moeda="real", desconto=None, acrescimo=None):
     v_bruto = valor_prod * qtde
 
+# condicional para aplicar desconto ou acréscimo e converter moeda
     if desconto:
 
         v_liquido = v_bruto - (v_bruto * (desconto / 100))
@@ -31,5 +33,6 @@ def calcular_valor(valor_prod, qtde, moeda="real", desconto=None, acrescimo=None
 
         return 0
 
+# Exemplo de uso da função e impressão do resultado
 valor_a_pagar = calcular_valor(valor_prod=32, qtde=5, desconto=5)
 print(f"O valor final da conta é R$ {valor_a_pagar}")
